@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1039,
+  "structure": "umbrella",
+  "slug": "financebrokercentralcoast-109",
+  "project": "mortgage-broker-central-coast-faq-f9cb4b6eb73d171251a5a9cd1beda",
+  "parent_t1_ref": "financebrokercentralcoast-153",
+  "node_role": "feeder",
+  "money_target": "financebrokercentralcoast.com.au",
+  "primary_kw": "mortgage broker central coast faq",
+  "intended_url": "https://sites-e470-2.web.app/mortgage-broker-central-coast-faq-f9cb4b6eb73d171251a5a9cd1beda/",
+  "tier": "T2",
+  "writeback_nonce": "23503009cd7f3f29",
+  "links": [
+    {
+      "target_url": "http://mortgage-broker-central-coast-red-flags-bdc06f8f2b465d702b344a9.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "http://mortgage-broker-central-coast-red-flags-bdc06f8f2b465d702b344a9.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
